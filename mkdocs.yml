@@ -1,1 +1,22 @@
-site_name: My Docs
+site_name: Edward Miao
+nav:
+  - Home:
+      - index.md
+      - Guides:
+          - Overview: Overview/guides.md
+          - Setup: Setup/setup.md
+      - Projects:
+          - Week1:
+            - Day 1: weekly files/week1/index.md
+            - Day 2: weekly files/week1/day2.md
+  - About: about.md
+  - Reflection: reflection.md
+
+theme:
+  name: mkdocs
+  highlightjs: true
+  hljs_languages:
+    - yaml
+    - rust
+    - python
+theme: readthedocs
