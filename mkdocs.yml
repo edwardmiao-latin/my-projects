@@ -1,16 +1,12 @@
 site_name: Edward Miao
 nav:
   - Home:
-      - index.md
-      - Guides:
-          - Overview: Overview/guides.md
-          - Setup: Setup/setup.md
-      - Projects:
-          - Week1:
-            - Day 1: weekly files/week1/day1.md
-            - Day 2: weekly files/week1/day2.md
-            - Day 3: weekly files/week1/day3.md
-            - Day 4: weekly files/week1/day4.md
+      - Python projects:
+          - Week 1 - Python Code:
+            - Day 1 - Basic Example: weekly files/week1/day1.md
+            - Day 2 - If-Else: weekly files/week1/day2.md
+            - Day 3 - For Loop: weekly files/week1/day3.md
+            - Day 4 - Functions and Recursives: weekly files/week1/day4.md
   - About: about.md
   - Reflection: reflection.md
 
