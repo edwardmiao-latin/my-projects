@@ -1,8 +1,8 @@
 site_name: Edward Miao
 nav:
   - Home:
-      - Welcome: index.md
       - About: about.md
+      - Welcome: index.md
       - Python projects:
           - Week 1 - Python Code:
             - Day 1 - Basic Example: weekly files/week1/day1.md
