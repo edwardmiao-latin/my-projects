@@ -31,12 +31,14 @@ My notes and research on genetics will go here. *First entry coming soon.*
 
 ### Engineering
 
-My engineering notes and projects will go here. *First entry coming soon.*
+I keep my engineering work (starting in 9th grade) in my [Engineering Projects](https://github.com/edwardmiao-latin/Engineering-Projects) repository on GitHub.
+
+#### Engineering I
+
+- **Current Affairs**: Arduino code for a traffic lights circuit board (PCB)
+- **Plane & Simple**: my project document
 
 ## More on this site
 
 - [About](about.md): who I am
 - [Reflection](reflection.md): problems I ran into and how I solved them
-
----
-
