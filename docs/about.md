@@ -27,4 +27,8 @@ I'm a freshman in the Upper School at **Charlotte Latin School**. I enjoy buildi
 - **Music**: piano
 - **Games**: chess
 
+## 🤖 About this site
+
+I created this site by working with [Claude](https://claude.com), an AI assistant made by Anthropic.
+
 ![alt text](IMG_4214.jpeg)

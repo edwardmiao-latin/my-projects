@@ -4,6 +4,8 @@ Hi, I'm Edward, a freshman in the Upper School at Charlotte Latin School. This s
 
 I will add to it as I go, including the code I write, the notes I take, and the problems I run into.
 
+*I created this site by working with [Claude](https://claude.com), an AI assistant made by Anthropic.*
+
 ## Exploring nature
 
 I love nature, and I am an active member of [iNaturalist](https://www.inaturalist.org), where I have shared more than 100 observations of the living things around me. I hope everyone can take time to observe nature, stay curious about it, and help protect it.
@@ -35,3 +37,6 @@ My engineering notes and projects will go here. *First entry coming soon.*
 
 - [About](about.md): who I am
 - [Reflection](reflection.md): problems I ran into and how I solved them
+
+---
+
