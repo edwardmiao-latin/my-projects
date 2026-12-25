@@ -65,6 +65,12 @@
               <ul class="current">
                 <li class="toctree-l1 current"><a class="reference internal current" href="#">Reflection</a>
     <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#week-1">Week 1</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#ssh-setup">SSH setup</a>
+    </li>
+        </ul>
+    </li>
     </ul>
                 </li>
               </ul>
@@ -91,12 +97,22 @@
           <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
             <div class="section" itemprop="articleBody">
               
-                <h2 id="week1-setup">Week1 Setup</h2>
-<p>I have received an error that had kept saying,</p>
-<p>Enter passphrase for key '/home/edwardmiao/.ssh/id_ed25519':</p>
-<p>I had asked Gemini how to resolve this problem, and this is what it told me to use:</p>
-<p>eval "$(ssh-agent -s)"
-ssh-add ~/.ssh/edward</p>
+                <h1 id="reflection">Reflection</h1>
+<h2 id="week-1">Week 1</h2>
+<h3 id="ssh-setup">SSH setup</h3>
+<p><strong>The problem:</strong> While setting up SSH, I kept seeing this message:</p>
+<pre><code class="language-text">Enter passphrase for key '/home/edwardmiao/.ssh/id_ed25519':
+</code></pre>
+<p><strong>What I tried:</strong> I asked Gemini how to resolve this, and it told me to run these two commands:</p>
+<pre><code class="language-bash">eval &quot;$(ssh-agent -s)&quot;
+ssh-add ~/.ssh/edward
+</code></pre>
+<p><strong>What the commands do:</strong></p>
+<ul>
+<li><code>eval "$(ssh-agent -s)"</code> starts the SSH agent, a program that remembers unlocked keys, and connects my terminal to it.</li>
+<li><code>ssh-add</code> adds a key to the agent. It asks for the passphrase once, and then the agent supplies the key whenever it is needed.</li>
+</ul>
+<p><strong>What I learned:</strong> The message was not actually an error. My SSH key is protected by a passphrase, and SSH was asking me to unlock it.</p>
               
             </div>
           </div><footer>
