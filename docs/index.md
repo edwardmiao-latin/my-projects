@@ -4,6 +4,12 @@ Hi, I'm Edward, a freshman in the Upper School at Charlotte Latin School. This s
 
 I will add to it as I go, including the code I write, the notes I take, and the problems I run into.
 
+## Exploring nature
+
+I love nature, and I am an active member of [iNaturalist](https://www.inaturalist.org), where I have shared more than 100 observations of the living things around me. I hope everyone can take time to observe nature, stay curious about it, and help protect it.
+
+You can see what I have found on my iNaturalist profile: [cranberrychess](https://www.inaturalist.org/people/cranberrychess).
+
 ## What I'm studying
 
 ### Python
