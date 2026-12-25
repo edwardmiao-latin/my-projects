@@ -1,6 +1,7 @@
 site_name: Edward Miao
 nav:
   - Home:
+      - Welcome: index.md
       - About: about.md
       - Python projects:
           - Week 1 - Python Code:

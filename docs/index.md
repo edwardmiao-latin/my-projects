@@ -1,17 +1,31 @@
-# Welcome to MkDocs
+# Edward Miao's Learning Log
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+Hi, I'm Edward, a freshman in the Upper School at Charlotte Latin School. This site is where I record what I am studying and the research I am working on in three areas: **Python**, **genetics**, and **engineering**.
 
-## Commands
+I will add to it as I go, including the code I write, the notes I take, and the problems I run into.
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
+## What I'm studying
 
-## Project layout
+### Python
 
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+I am learning Python step by step, with a short program for each topic.
+
+| Week 1 | Topic |
+| --- | --- |
+| [Day 1](weekly files/week1/day1.md) | A basic example: calculating a factorial |
+| [Day 2](weekly files/week1/day2.md) | Making decisions with if-else |
+| [Day 3](weekly files/week1/day3.md) | For loops, `continue`, and `pass` |
+| [Day 4](weekly files/week1/day4.md) | Functions and recursion |
+
+### Genetics
+
+My notes and research on genetics will go here. *First entry coming soon.*
+
+### Engineering
+
+My engineering notes and projects will go here. *First entry coming soon.*
+
+## More on this site
+
+- [About](about.md): who I am
+- [Reflection](reflection.md): problems I ran into and how I solved them
