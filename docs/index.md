@@ -24,6 +24,7 @@ I am learning Python step by step, with a short program for each topic.
 | [Day 2](weekly files/week1/day2.md) | Making decisions with if-else |
 | [Day 3](weekly files/week1/day3.md) | For loops, `continue`, and `pass` |
 | [Day 4](weekly files/week1/day4.md) | Functions and recursion |
+| [Day 5](weekly files/week1/day5.md) | Lambda Functions |
 
 ### Genetics
 
